@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ehsan Yousaf — WordPress & Frontend98 Developer</title>
+
+  <!-- Google Fonts — Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Our CSS file -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+</head>
+
+<body>
+
+  <!-- ================================================
+       BACKGROUND LAYERS (always fixed, never scroll)
+  ================================================ -->
+  <div class="bg-fixed">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-pattern"></div>
+  </div>
+
+  <!-- Mouse tracking glow div (JS moves this) -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ================================================
+       NAVIGATION
+  ================================================ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo">Ehsan<span>.</span></a>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <button class="theme-btn" id="themeBtn" title="Toggle theme" aria-label="Toggle theme"></button>
+        <button class="burger" id="burgerBtn">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-nav glass" id="mobileNav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- ================================================
+       HERO SECTION
+  ================================================ -->
+  <section id="home" class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+
+        <!-- Left: Text -->
+        <div class="hero-text">
+          <div class="available-badge">
+            <span class="pulse-dot"></span>
+            Available for freelance work
+          </div>
+
+          <h1 class="hero-name">
+            Ehsan<br><span class="gradient-text">Yousaf</span>
+          </h1>
+
+          <p class="hero-role">WordPress & Full Stack Developer</p>
+
+          <p class="hero-desc">
+            I build professional websites with WordPress, PHP, and JavaScript.
+            Turning ideas into fast, clean, and beautiful digital experiences —
+            from landing pages to full e-commerce stores.
+          </p>
+
+          <div class="hero-btns">
+            <a href="#contact" class="btn-primary">💬 Hire Me</a>
+            <a href="#skills" class="btn-outline">🚀 View Skills</a>
+          </div>
+
+          <div class="tech-chips">
+            <span class="chip">WordPress</span>
+            <span class="chip">PHP</span>
+            <span class="chip">JavaScript</span>
+            <!-- <span class="chip">MySQL</span> -->
+            <span class="chip">Bootstrap</span>
+            <span class="chip">WooCommerce</span>
+          </div>
+        </div>
+
+        <!-- Right: Visual -->
+        <div class="hero-visual">
+          <div class="photo-wrap">
+            <div class="ring-spin"></div>
+            <div class="ring-dash">
+              <div class="ring-node node-top"></div>
+              <div class="ring-node node-bottom"></div>
+            </div>
+            <div class="photo-circle"><img src="profile pic.jfif" alt=""></div>
+
+            <!-- Floating cards -->
+            <div class="glass float-card float-1">
+              🏢 MMA Technologies
+              <span>Part-time Developer</span>
+            </div>
+            <div class="glass float-card float-2">
+              🏢 CodeAlpha
+              <span>Internship</span>
+            </div>
+            <!-- <div class="glass float-card float-2">
+              ⚡ 5+ Projects
+              <span>Successfully Delivered</span>
+            </div> -->
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Scroll down indicator -->
+    <div class="scroll-cue" id="scrollCue">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       ABOUT SECTION
+  ================================================ -->
+  <section id="about" class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-label">Get to know me</span>
+        <h2 class="section-title">About Me</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="glass about-card reveal">
+          <p>
+            I'm a Full Stack Web Development student based in Lahore, Pakistan,
+            with hands-on experience building real projects at
+            <strong>MMA Technologies</strong>. I specialize in WordPress
+            development — from custom themes to WooCommerce stores.
+          </p>
+          <p>
+            My journey started with WordPress before formal coding, giving me a
+            practitioner's mindset. I combine CMS expertise with clean PHP,
+            JavaScript, and SQL to deliver complete solutions.
+          </p>
+          <p>
+            Mentored through <strong>Digital Sphere</strong>, I'm constantly
+            growing — currently leveling up my JavaScript and React skills to
+            become a true Full Stack developer.
+          </p>
+          <div class="about-btns">
+            <a href="#contact" class="btn-primary">Let's Work Together</a>
+            <a href="https://fiverr.com/ehsan_techs" target="_blank" class="btn-outline">Fiverr Profile</a>
+          </div>
+        </div>
+
+        <div class="info-list reveal">
+          <div class="info-item glass">
+            <div class="info-icon">📍</div>
+            <div>
+              <span class="info-label">Location</span>
+              <strong>Lahore, Pakistan</strong>
+            </div>
+          </div>
+          <div class="info-item glass">
+            <div class="info-icon">🏢</div>
+            <div>
+              <span class="info-label">Current Work</span>
+              <strong>Self Employed</strong>
+            </div>
+          </div>
+          <div class="info-item glass">
+            <div class="info-icon">🎓</div>
+            <div>
+              <span class="info-label">Education</span>
+              <strong>Intermediate</strong>
+            </div>
+          </div>
+          
+          <div class="info-item glass">
+            <div class="info-icon">💼</div>
+            <div>
+              <span class="info-label">Freelance</span>
+              <strong>ehsan_techs on Fiverr</strong>
+            </div>
+          </div>
+          <div class="info-item glass">
+            <div class="info-icon">🏢</div>
+            <div>
+              <span class="info-label">Interships</span>
+              <strong>CodeAlpha.{1-month}</strong>
+            </div>
+          </div>
+          <div class="info-item glass">
+            <div class="info-icon">🏢</div>
+            <div>
+              <span class="info-label">LinkedIn</span>
+              <strong>Ehsan Yousaf</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       SKILLS SECTION
+  ================================================ -->
+  <section id="skills" class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-label">What I work with</span>
+        <h2 class="section-title">Skills & Technologies</h2>
+        <p class="section-sub">A complete toolkit for building modern, functional websites from front to back.</p>
+        <div class="divider"></div>
+      </div>
+
+      <!-- JS will fill this grid -->
+      <div class="skills-grid" id="skillsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       SERVICES SECTION
+  ================================================ -->
+  <section id="services" class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-label">What I offer</span>
+        <h2 class="section-title">Services</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="services-grid">
+        <div class="glass service-card reveal">
+          <span class="service-icon">🌐</span>
+          <h3 class="service-title">WordPress Development</h3>
+          <p class="service-desc">Custom themes, plugins, WooCommerce stores, and full site builds tailored to your
+            business.</p>
+        </div>
+        <div class="glass service-card reveal">
+          <span class="service-icon">🛒</span>
+          <h3 class="service-title">E-Commerce Stores</h3>
+          <p class="service-desc">WooCommerce setup, product pages, payment integration, and conversion-focused design.
+          </p>
+        </div>
+        <div class="glass service-card reveal">
+          <span class="service-icon">⚡</span>
+          <h3 class="service-title">Speed Optimization</h3>
+          <p class="service-desc">Fixing slow WordPress sites — caching, image compression, database cleanup, Core Web
+            Vitals.</p>
+        </div>
+        <div class="glass service-card reveal">
+          <span class="service-icon">🎨</span>
+          <h3 class="service-title">Landing Page Design</h3>
+          <p class="service-desc">High-converting landing pages built with HTML, CSS, Bootstrap, and JavaScript.</p>
+        </div>
+        <div class="glass service-card reveal">
+          <span class="service-icon">🔧</span>
+          <h3 class="service-title">WordPress Fixes</h3>
+          <p class="service-desc">Plugin conflicts, broken layouts, white screen issues, login problems — fixed fast.
+          </p>
+        </div>
+        <!-- <div class="glass service-card reveal">
+          <span class="service-icon">🗄️</span>
+          <h3 class="service-title">PHP & MySQL Backend</h3>
+          <p class="service-desc">Custom PHP logic, CRUD operations, form handling, and database-driven features.</p>
+        </div> -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       CONTACT SECTION
+  ================================================ -->
+  <section id="contact" class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-label">Let's talk</span>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-sub">Have a project in mind? Let's build something great together.</p>
+        <div class="divider"></div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <a href="mailto:ehsan_techs@gmail.com" class="glass contact-item">
+            <div class="contact-icon">📧</div>
+            <div>
+              <p class="contact-label">Email</p>
+              <p class="contact-value">ehsan_techs@gmail.com</p>
+            </div>
+          </a>
+          <a href="https://fiverr.com/ehsan_techs" target="_blank" class="glass contact-item">
+            <div class="contact-icon">💼</div>
+            <div>
+              <p class="contact-label">Fiverr</p>
+              <p class="contact-value">fiverr.com/ehsan_techs</p>
+            </div>
+          </a>
+          <div class="glass contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <p class="contact-label">Location</p>
+              <p class="contact-value">Lahore, Pakistan</p>
+            </div>
+          </div>
+          <div class="glass contact-item">
+            <div class="contact-icon">⏰</div>
+            <div>
+              <p class="contact-label">Response Time</p>
+              <p class="contact-value">Within 24 hours</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="glass contact-form reveal" id="contactForm">
+          <div class="form-field">
+            <label>Your Name</label>
+            <input type="text" placeholder="John Doe" required />
+          </div>
+          <div class="form-field">
+            <label>Email Address</label>
+            <input type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-field">
+            <label>Message</label>
+            <textarea rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-width" id="submitBtn">
+            Send Message →
+          </button>
+          <p id="successMsg" class="success-msg">✅ Message sent! I'll reply soon.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       FOOTER
+  ================================================ -->
+  <footer>
+    <div class="wrap footer-inner">
+      <a href="#home" class="logo">Ehsan<span>.</span></a>
+      <p>WordPress & Full Stack Developer — Lahore, Pakistan</p>
+      <p class="copy">© 2026 Ehsan Yousaf. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Our JS file — at bottom so HTML loads first -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>
